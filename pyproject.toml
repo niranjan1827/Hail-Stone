@@ -1,0 +1,32 @@
+[project]
+name = "hailstone"
+version = "0.1.0"
+description = "Lightweight, Windows-first open-source desktop AI computer-use agent by The Right Thing Studio"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+    { name = "The Right Thing Studio" }
+]
+dependencies = [
+    "PySide6-Essentials>=6.7.0",
+    "httpx>=0.27.0",
+    "mss>=9.0.1",
+    "Pillow>=10.4.0",
+    "numpy>=1.26.0",
+    "sounddevice>=0.4.7",
+    "pynput>=1.7.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+    "pyinstaller>=6.9.0",
+]
+
+[project.scripts]
+hailstone = "src.main:main"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

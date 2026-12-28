@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="iceEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="45%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="navyCore" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="60%" stop-color="#091326"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="facetLight" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="iceGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer crystal silhouette (sharp hexagonal ice shard) -->
+  <polygon
+    points="128,14 214,64 214,192 128,242 42,192 42,64"
+    fill="url(#navyCore)"
+    stroke="url(#iceEdge)"
+    stroke-width="8"
+    stroke-linejoin="round"
+    filter="url(#iceGlow)"
+  />
+
+  <!-- Inner crystal facets -->
+  <polygon points="128,14 214,64 128,128" fill="url(#facetLight)" opacity="0.55"/>
+  <polygon points="128,14 42,64 128,128" fill="#7DD3FC" opacity="0.22"/>
+  <polygon points="214,64 214,192 128,128" fill="#0284C7" opacity="0.25"/>
+  <polygon points="42,64 42,192 128,128" fill="#0F172A" opacity="0.65"/>
+  <polygon points="128,242 214,192 128,128" fill="#38BDF8" opacity="0.20"/>
+  <polygon points="128,242 42,192 128,128" fill="#0C4A6E" opacity="0.55"/>
+
+  <!-- Crisp geometric ice-crystal ribs -->
+  <g stroke="#7DD3FC" stroke-width="3.5" stroke-linecap="round" opacity="0.9">
+    <line x1="128" y1="22" x2="128" y2="234"/>
+    <line x1="48" y1="68" x2="208" y2="188"/>
+    <line x1="208" y1="68" x2="48" y2="188"/>
+  </g>
+
+  <!-- Deep navy core diamond with electric cyan rim -->
+  <polygon
+    points="128,76 172,128 128,180 84,128"
+    fill="#091124"
+    stroke="#E0F2FE"
+    stroke-width="4"
+    stroke-linejoin="round"
+  />
+  <polygon
+    points="128,96 154,128 128,160 102,128"
+    fill="#38BDF8"
+    opacity="0.9"
+  />
+</svg>
